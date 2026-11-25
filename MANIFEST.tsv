@@ -1,0 +1,67 @@
+name	status	source	source_sha256	master_size	note
+App 04	TODO				
+App 05	TODO				
+App 09	TODO				
+App 42	TODO				
+App 48	TODO				
+App 56	TODO				
+App 62	TODO				
+App 63	TODO				
+App 64	TODO				
+App 67	TODO				
+App Store	OK	ios18-ipsw	d9adc18cfefce4e9749086134588443b6426bb51f63e72fb332ddda5d86cef26	1024x1024	AppStore.app / com.apple.AppStore
+Apple Business	OK	cand/Apple_Business.png	7959a3cccccc070de91390c7fd88f142a202d261dfba45d13e47a36f1768379d	1024x1024	App Store CDN / official Apple developer artwork
+Apple Research	OK	cand/Apple_Research.png	b78ed53a241d32ad30631c8a4686185d41b27173db9452edc2dca4a908f95595	1024x1024	App Store CDN / official Apple research app artwork
+Apple Sports	OK	cand/Apple_Sports.png	edcf1df8cfe29a6f8e97272a3fe7701db98274859ea74678b92dfaf3d03d70e9	1024x1024	App Store CDN / official Apple Sports artwork
+Apple Store	OK	cand/Apple_Store.png	6ef682b86be6bfb5ae82d8e5d54e1e80fb6af6950b00119a82ec19e16af2cfe1	1024x1024	App Store CDN / official Apple Store artwork
+Apple TV Remote	OK	cand/Apple_TV_Remote.png	a6f12bd5f2c2a4b6ae63404b0896834e6649012fb166507b22d059cdbe94af55	1024x1024	App Store CDN id 6762877860
+Books	OK	ios18-ipsw	c73e08b9c85ebc793c29c2f2a1b880efdc54e9c8dfc9aba34e66d3023f063768	1024x1024	Books.app / com.apple.iBooks
+Calculator	OK	ios18-ipsw	84ce0726524ac66cba2860836d4718ead13fd34c2e2eaffd5a7e6afeb9db9f5b	1024x1024	Calculator.app / com.apple.calculator
+Calendar	OK	ios18-ipsw	c9fe9e10981b46f9405aba036a3e27978f6d54d4ff4bc573165650ce602891d7	1024x1024	MobileCal.app / com.apple.mobilecal
+Camera	OK	ios18-ipsw	cec92274292cbe47a3facdbf10fe51e1dc7dac3f0c90960575e8d4562f030c78	1024x1024	Camera.app / com.apple.camera
+Clock	OK	ios18-ipsw	37da8a99524738c74ab4a85465ea8f4cba24e92131c784f205172f9f9ea2245f	1024x1024	MobileTimer.app / com.apple.mobiletimer
+Compass	OK	ios18-ipsw	2a6e8d1db02ad9369fd36169b13d67f7b8cc51160b6a741dfe3afc3e8e244443	1024x1024	Compass.app / com.apple.compass
+Contacts	OK	ios18-ipsw	7e497354200ebf5aec3763022197cf52143a4a5886613ff185b8ba5051c1a66d	1024x1024	Contacts.app / com.apple.MobileAddressBook
+FaceTime	OK	ios18-ipsw	4062b12389f546d2545144feb168dd2347649725e6767fcaae7bd715c56af535	1024x1024	FaceTime.app / com.apple.facetime
+Files	OK	ios18-ipsw	8057381766868c05c53ce22bf64eb88ba3328e921aff8117efe17ffd400cb7da	1024x1024	Files.app / com.apple.DocumentsApp
+Final Cut Camera	OK	build/Final Cut Camera.png	21bfcd78688340fa9e7ea43f93e483b2d424f29e41f2cffbfd6c93ce7785e66c	1024x1024	true-1024 iOS 18 light-pack master
+Final Cut Pro	OK	build/Final Cut Pro.png	2503b1161fe61f2d03854908f752d9f2577ab95401da382fe1b4d781172d1609	1024x1024	true-1024 iOS 18 light-pack master
+Find My	OK	ios18-ipsw	e2d16946b645e86754b451c7c84e3853c384511a38d3e4b251b7816a29b5b2c6	1024x1024	FindMy.app / com.apple.findmy
+Fitness	OK	ios18-ipsw	78e19ff74b2adc64fab0ddfbf0c56dd838805e409099bdc7bb5fd15ca095cb0a	1024x1024	Fitness.app / com.apple.Fitness
+Freeform	OK	ios18-ipsw	fcf870084179c01724bfcc62483b3b5747a300099ab1a19c88790b47f53aa722	1024x1024	Freeform.app / com.apple.freeform
+GarageBand	OK	build/GarageBand.png	840201213a54035064c79256bd4fe4303d9fd1441fab29c72d658c008d8a6b40	1024x1024	true-1024 iOS 18 light-pack master
+Health	OK	ios18-ipsw	d94fc20f9f0313c43508f5061afe30682eac98ffdcebe66f8602a4a52d950c08	1024x1024	Health.app / com.apple.Health
+Home	OK	ios18-ipsw	70facacba3f7d5eed09f771df34ad59fe5af39a42ea13f20476cd118f13452ac	1024x1024	Home.app / com.apple.Home
+Image Playground	OK	cand/Image_Playground.png	07b993ff0f84770e6d400a49afdd825905e45af023f106078e2955fa07000603	1024x1024	App Store CDN / official Apple artwork
+Journal	OK	ios18-ipsw	cf01558e43ca0ad3024eb36ea530fecdf2afdb2743daa3361bc60bf8c9266c1a	1024x1024	Journal.app / com.apple.journal
+Keynote	OK	build/Keynote.png	ece64e98fcd83e951b9b6cdd65c798a14eedebe15a67b757ad9b3401252cb876	1024x1024	true-1024 iOS 18 light-pack master
+Magnifier	OK	ios18-ipsw	a9f151c23f7b9cbf5707172d52e8ec3acdb315967a8a3b446156a7fdf6be1e69	1024x1024	Magnifier.app / com.apple.Magnifier
+Mail	OK	ios18-ipsw	0021ef7283048662640f72bfbb66fc4f87fb4158b39ccd2659e9aa2a81890438	1024x1024	MobileMail.app / com.apple.mobilemail
+Maps	OK	ios18-ipsw	7be195ac593e604b5102b54549cd367bacf1490bc732979d06a597b578da8615	1024x1024	Maps.app / com.apple.Maps
+Measure	OK	ios18-ipsw	90f4972b83d890be8076c6b4b7914298f18f7077e5a78ce64336164cd4d0c696	1024x1024	Measure.app / com.apple.measure
+Messages	OK	ios18-ipsw	b9ad604525e2202819830f28a9f719efaf20c34f0ca46d3519031862ee0750b2	1024x1024	MobileSMS.app / com.apple.MobileSMS
+Music	OK	ios18-ipsw	1ea4bfac653c55bbcdfd43dd542cb0e92bf475f97f4fdd74dbb1836d55717bf6	1024x1024	Music.app / com.apple.Music
+Music Classical	OK	build/Music Classical.png	2860a0ff3d144f87042b4dadc4c16c415e0ef0f201af7e2413ae299a1f4985be	1024x1024	true-1024 iOS 18 light-pack master
+News	OK	ios18-ipsw	154f828b0207ff071063e75985f043edf75dcd868598f599f9f8c7e25078d829	1024x1024	News.app / com.apple.news
+Notes	OK	ios18-ipsw	0b884988c5c48f9a14d4bde5e9041a3566d1cb94a1fa9a043b294eed5e4ea483	1024x1024	MobileNotes.app / com.apple.mobilenotes
+Numbers	OK	build/Numbers.png	eb80cca3830d6662e4cbadbf7d7fbecca3b72ebbcbcad666155863ab81a3d7b1	1024x1024	true-1024 iOS 18 light-pack master
+Pages	OK	build/Pages.png	8ef223fe3193994a3ee30f8dc368a3986484fcc4ba8e4bee7ba48a277c30c1c2	1024x1024	true-1024 iOS 18 light-pack master
+Passwords	OK	ios18-ipsw	42adfaa73e90a5a1909c192fb29bab9fb08ec84f7bd055a1318afa14ee86fd89	1024x1024	Passwords.app / com.apple.Passwords
+Phone	OK	ios18-ipsw	6effb62a8245276817565b9be57515bd26030607eb0dbbf0ada12eee83563653	1024x1024	MobilePhone.app / com.apple.mobilephone
+Photos	OK	ios18-ipsw	64808fb901f12538eb577fe78a3112966643cea143c59cf63e5c1906e4394798	1024x1024	MobileSlideShow.app / com.apple.mobileslideshow
+Podcasts	OK	ios18-ipsw	4cf2f8cea7e0f36596e5f5eb9c6e9196519547c7ebca7b83e3822828997234b5	1024x1024	Podcasts.app / com.apple.podcasts
+Reminders	OK	ios18-ipsw	0aa0c3f047e1ca4f219eadbe6f7839f9338e8a5c8360ea02b8def47f5a42a10d	1024x1024	Reminders.app / com.apple.reminders
+Safari	OK	ios18-ipsw	58f575be1b934b5cefd878863fe10ececf5c565e50c8f12328a5bf0dee5238bb	1024x1024	MobileSafari.app / com.apple.mobilesafari
+Settings	OK	ios18-ipsw	f9ac49d7ede9f242919ac932e9d25cda7891f1c7b83ddf12be8f22ba98702164	1024x1024	Preferences.app / com.apple.Preferences
+Shazam	OK	wayback/Shazam_1024.png	53f57e236e41f4b3ef821c5eedc0d522755edab4c74d6fb34ee280f0f76b4cde	1024x1024	archived official App Store icon, true 1024
+Stocks	OK	ios18-ipsw	b0738faad0ede35ce4943fa9ff5bc578bba0782bee230fdd13990115639b4649	1024x1024	Stocks.app / com.apple.stocks
+TV	OK	ios18-ipsw	0a95c345a3d33961463e13d1d3a4c36594f0779035c2a754ac3848d062249ad7	1024x1024	AppleTV.app / com.apple.tv
+TestFlight	OK	build/TestFlight.png	2d13ea4660fa08be1af8e468266cce71f9caf7e539accf3816cb694ea17f1709	1024x1024	true-1024 iOS 18 light-pack master
+Tips	OK	ios18-ipsw	55f07949658f061de58fd2f533e8be489f64d3957248b519f5214261ff5a5fa1	1024x1024	Tips.app / com.apple.tips
+Translate	OK	ios18-ipsw	727e93172648e86fad4fb68161cc19254be2896717a7b4b121ce2bf64e99c369	1024x1024	SequoiaTranslator.app / com.apple.Translate
+Voice Memos	OK	ios18-ipsw	f12172a8c5461c084e15be2536a3da28996a45d2024d085000645b510c66f4d7	1024x1024	VoiceMemos.app / com.apple.VoiceMemos
+Wallet	OK	ios18-ipsw	e67fffc09a2799bfaf89c4cb3da60a26756a4cb1c0dc4e8e45da1d68fb94a2c1	1024x1024	Passbook.app / com.apple.Passbook
+Watch	OK	ios18-ipsw	dfe800364d60ce6e34d3d45d78fcca2a381f93753b40c17feb3986cd0d1f4f87	1024x1024	Bridge.app / com.apple.Bridge
+Weather	OK	ios18-ipsw	0c90dd427c271cc67ff3b34d2eab4bca2bca21e5dc1347169bc8a00429df7ecd	1024x1024	Weather.app / com.apple.weather
+iMovie	OK	wayback/iMovie_1024.png	b6d342af25722300e2857b4574d8b56828e55b31f48b804b08d532443743d3cd	1024x1024	archived official App Store icon, true 1024
+iTunes Store	OK	ios18-ipsw	abd1b98f1ff8a1c90f393b9c92186e66e5e66e371a87e095ac217612f5b3217f	1024x1024	MobileStore.app / com.apple.MobileStore
